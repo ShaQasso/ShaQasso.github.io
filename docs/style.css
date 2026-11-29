@@ -152,3 +152,11 @@ table.lb { width: 100%; border-collapse: collapse; font-size: 16px; }
 .lb td.n { font-weight: 700; letter-spacing: .12em; }
 .lb td.m { color: var(--dim); text-align: right; }
 .lb td.s { text-align: right; font-weight: 700; width: 80px; }
+
+/* Tools page: contents of a downloaded bundle */
+.files { flex: 1 1 380px; min-width: 0; max-width: 480px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+.files ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.files li { display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-top: 1px solid var(--line); }
+.files b { font: 600 15px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--yellow); }
+.files li span { font-size: 15px; color: var(--soft); }
+.panel .refs a { overflow-wrap: anywhere; }

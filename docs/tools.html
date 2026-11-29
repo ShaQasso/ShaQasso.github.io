@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tools · Shaqed Carasso</title>
+<meta name="description" content="ShinyBiomeGen, a Shiny app that gives every student their own randomized microbiome dataset from curatedMetagenomicData, ready for MicrobiomeAnalyst.">
+<link rel="canonical" href="https://shaqasso.github.io/tools.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tools · Shaqed Carasso">
+<meta property="og:description" content="ShinyBiomeGen, a Shiny app that gives every student their own randomized microbiome dataset for teaching.">
+<meta property="og:image" content="https://shaqasso.github.io/media/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap nav">
+<a class="brand" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i></span>Shaqed Carasso</a>
+<nav aria-label="Main">
+<a href="index.html#research">Research</a>
+<a href="mbiota.html">Mbiota</a>
+<a href="tools.html" aria-current="page">Tools</a>
+<a href="publications.html">Publications</a>
+<a href="media/Carasso_Shaqed_CV_2026.pdf" target="_blank" rel="noopener">CV</a>
+<a href="mailto:scarasso@broadinstitute.org">Contact</a>
+</nav>
+</header>
+<main>
+
+<section class="wrap hero" id="shinybiomegen">
+<div class="text">
+<span class="label yellow">Tools · ShinyBiomeGen</span>
+<h1>A microbiome dataset for every student</h1>
+<p class="body">ShinyBiomeGen is a small Shiny app for teaching microbiome analysis on real data. A student types their identifier and downloads a random subset of public metagenomes drawn just for them. Nobody in the class has the same samples, and the same identifier always brings back the same set.</p>
+<div class="actions"><a class="btn" href="https://huggingface.co/spaces/ShaQasso/ShinyBiomeGen" target="_blank" rel="noopener">Open the app</a><a href="https://github.com/ShaQasso/ShinyBiomeGen" target="_blank" rel="noopener">Source on GitHub →</a></div>
+<span class="note">Free, runs in the browser. It may take a minute to wake up.</span>
+</div>
+<div class="files" aria-label="Contents of a downloaded bundle">
+<span class="label">One student's bundle</span>
+<ul>
+<li><b>counts_table.csv</b><span>taxa × samples counts</span></li>
+<li><b>taxonomy_table.csv</b><span>kingdom to species</span></li>
+<li><b>metadata.csv</b><span>body site, or condition, age, BMI, country</span></li>
+<li><b>dataset_info.txt</b><span>study, date, identifier hash</span></li>
+</ul>
+</div>
+</section>
+
+<section class="story">
+<div class="wrap">
+<div class="step">
+<span class="label">1 · The seed</span>
+<div class="text"><h2>The student's identifier picks the samples</h2>
+<p class="body">The identifier, such as the part of an email before the @, is hashed into a random seed. That seed decides which samples are drawn, so each student's draw is their own and can be downloaded again unchanged.</p></div>
+</div>
+<div class="step">
+<span class="label">2 · The question</span>
+<div class="text"><h2>Body sites, or disease against control</h2>
+<p class="body">In body sites mode, a student gets 15 stool, 15 skin and 15 oral samples from the Human Microbiome Project, to see how different the communities are across the body. In disease mode, they choose one published study, such as colorectal cancer, IBD or type 2 diabetes, and get cases and controls, 10 to 50 per group. The list includes every study in curatedMetagenomicData with at least 25 of each.</p></div>
+</div>
+<div class="step">
+<span class="label">3 · The analysis</span>
+<div class="text"><h2>Ready for MicrobiomeAnalyst</h2>
+<p class="body">The profiles are species-level MetaPhlAn abundances from curatedMetagenomicData, exported as counts with a taxonomy table and sample metadata. The files load straight into MicrobiomeAnalyst, so students can go from download to composition plots, alpha and beta diversity and differential abundance without writing code.</p></div>
+</div>
+</div>
+</section>
+
+<section class="panel dark">
+<div class="wrap">
+<div class="text">
+<span class="label">What it is for</span>
+<h2>Real data, a different answer for each student</h2>
+<p class="body">I built it for the microbiome part of the bacteriology course at the Technion Faculty of Medicine. Medical students analyse real cohorts and must interpret their own results, including null ones, because no one else has the same data. An instructor can enter any student's identifier to get their exact dataset back. The same approach works for any course that teaches microbiome analysis.</p>
+</div>
+</div>
+</section>
+
+<section class="panel">
+<div class="wrap">
+<div class="text">
+<span class="label">Data and citation</span>
+<p class="body">All data come from curatedMetagenomicData and the studies it collects. If you use ShinyBiomeGen, please cite it together with them. The <a href="https://github.com/ShaQasso/ShinyBiomeGen#citation" target="_blank" rel="noopener">repository</a> lists the full references.</p>
+<ul class="refs">
+<li><span class="k">Data</span> <span class="c">Pasolli E, Schiffer L, et al. Accessible, curated metagenomic data through ExperimentHub.</span> <span class="v"><em>Nat Methods</em> 14, 1023–1024 (2017).</span> <a href="https://doi.org/10.1038/nmeth.4468" target="_blank" rel="noopener">doi:10.1038/nmeth.4468</a></li>
+<li><span class="k">Body sites</span> <span class="c">The Human Microbiome Project Consortium. Structure, function and diversity of the healthy human microbiome.</span> <span class="v"><em>Nature</em> 486, 207–214 (2012).</span> <a href="https://doi.org/10.1038/nature11234" target="_blank" rel="noopener">doi:10.1038/nature11234</a></li>
+<li><span class="k">Analysis</span> <span class="c">Chong J, Liu P, Zhou G, Xia J. Using MicrobiomeAnalyst for comprehensive statistical, functional, and meta-analysis of microbiome data.</span> <span class="v"><em>Nat Protoc</em> 15, 799–821 (2020).</span> <a href="https://doi.org/10.1038/s41596-019-0264-1" target="_blank" rel="noopener">doi:10.1038/s41596-019-0264-1</a></li>
+</ul>
+</div>
+</div>
+</section>
+
+</main>
+<footer id="contact">
+<div class="wrap">
+<div class="col"><b>Shaqed Carasso, Ph.D.</b><span>Xavier lab, Broad Institute</span><span>Cambridge, MA</span></div>
+<div class="col"><a href="mailto:scarasso@broadinstitute.org">scarasso@broadinstitute.org</a><a href="https://scholar.google.com/citations?user=RTsG9ekAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/shaqed-carasso/" target="_blank" rel="noopener">LinkedIn</a><a href="media/Carasso_Shaqed_CV_2026.pdf" target="_blank" rel="noopener">CV (PDF)</a></div>
+</div>
+</footer>
+</body>
+</html>
