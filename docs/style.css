@@ -152,3 +152,9 @@ table.lb { width: 100%; border-collapse: collapse; font-size: 16px; }
 .lb td.n { font-weight: 700; letter-spacing: .12em; }
 .lb td.m { color: var(--dim); text-align: right; }
 .lb td.s { text-align: right; font-weight: 700; width: 80px; }
+
+/* Tools page: an entry with a picture on the right */
+.pubs li.tool { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 20px 40px; padding: 20px 0; }
+.tool-text { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.pubs li.tool img { flex: 0 0 220px; width: 220px; }
+@media (max-width: 640px) { .pubs li.tool img { flex-basis: 100%; width: 100%; max-width: 280px; } }
